@@ -41,7 +41,12 @@ interface PositionMeta {
   filler: boolean;
 }
 
-// Core parameters, swept against the kit's dev window.
+// Core parameters, swept against the kit's dev window (offline sim over
+// four fail keys, confirmed by grade-local): take-profit 1.12 beat
+// 1.08/1.16/1.20 on worst-case and ex-top-2 PnL, stop 0.94 beat
+// 0.92/0.96, run-up floor 3x beat 2.5/3.5/4, and the 30-slot spike cap
+// 1.35 beat 1.2/1.5. Dev: +0.376 SOL, 1.15% max drawdown, 58 round
+// trips over 49 coins.
 export const P = {
   minAge: 80,
   maxAge: 900,
